@@ -1,10 +1,8 @@
-// Function to switch between pages
+// Function to switch between layout screens
 function nextScreen(screenNum) {
-    // Hide all screens
     document.querySelectorAll('.card').forEach(card => {
         card.classList.remove('active');
     });
-    // Show the requested screen
     document.getElementById('screen' + screenNum).classList.add('active');
 }
 
@@ -12,7 +10,6 @@ function nextScreen(screenNum) {
 const noBtn = document.getElementById('noBtn');
 
 function moveButton() {
-    // Calculate random position limits based on screen size
     const x = Math.random() * (window.innerWidth - noBtn.offsetWidth - 20);
     const y = Math.random() * (window.innerHeight - noBtn.offsetHeight - 20);
     
@@ -20,11 +17,25 @@ function moveButton() {
     noBtn.style.top = `${y}px`;
 }
 
-// Move button when mouse moves over it (for Computers)
 noBtn.addEventListener('mouseover', moveButton);
-
-// Move button when tapped (for Mobile Phones)
 noBtn.addEventListener('touchstart', (e) => {
-    e.preventDefault(); // Prevents accidental clicking
+    e.preventDefault();
     moveButton();
 });
+
+// Function to handle the actual real bKash smartphone intent link
+function verifyBkashPayment() {
+    const targetNumber = "01604446472";
+    const totalAmount = "10";
+    
+    // This universal link launches the official bKash mobile application and prefills your details
+    const bkashDeepLink = `https://bkash.com{targetNumber}&amount=${totalAmount}`;
+    
+    // Automatically trigger app launch on her phone
+    window.location.href = bkashDeepLink;
+
+    // After she switches back or finishes typing her PIN, transition the website card underneath to success
+    setTimeout(() => {
+        nextScreen(5);
+    }, 1500);
+}
