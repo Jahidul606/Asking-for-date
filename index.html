@@ -37,17 +37,26 @@
         <button onclick="nextScreen(4)">Next ➡️</button>
     </div>
 
-    <!-- Screen 4: Funny Payment -->
-    <div id="screen4" class="card">
-        <h1>Checkout 💳</h1>
-        <p>Your total comes to: <strong>1000x Hugs & Kisses</strong></p>
-        <button onclick="nextScreen(5)">Pay Now 💖</button>
+    <!-- Screen 4: Real bKash Payment Screen -->
+    <div id="screen4" class="card bkash-card">
+        <div class="bkash-header">
+            <span class="bkash-logo">bKash</span>
+        </div>
+        <div class="bkash-body">
+            <h2>Payment Details 💳</h2>
+            <p class="bkash-instruction">Please "Send Money" to my Personal bKash Account:</p>
+            <div class="bkash-num-box">
+                <strong>01604446472</strong>
+            </div>
+            <p class="bkash-amount">Amount: <strong>10 BDT</strong></p>
+            <button class="bkash-btn" onclick="verifyBkashPayment()">Pay with bKash App 💖</button>
+        </div>
     </div>
 
     <!-- Screen 5: Success -->
     <div id="screen5" class="card">
         <h1>It's a Date! 🎉</h1>
-        <p>I can't wait to see you! Check your phone for details soon.</p>
+        <p>Your payment of 10 BDT was successfully processed! Check your phone for details soon.</p>
     </div>
 </body>
 </html>
