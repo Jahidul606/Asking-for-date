@@ -73,3 +73,54 @@ input[type="date"], input[type="time"] {
     margin: 10px 0;
     cursor: pointer;
 }
+
+/* Custom bKash Theme Layout Styling */
+.bkash-card {
+    border: 2px solid #e2136e;
+    padding: 0px !important;
+    overflow: hidden;
+}
+
+.bkash-header {
+    background-color: #e2136e;
+    color: white;
+    padding: 15px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.bkash-body {
+    padding: 25px;
+}
+
+.bkash-instruction {
+    color: #555;
+    font-size: 14px;
+}
+
+.bkash-num-box {
+    background: #f8f9fa;
+    border: 1px dashed #e2136e;
+    padding: 10px;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: #e2136e;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.bkash-amount {
+    font-size: 18px;
+    color: #333;
+}
+
+.bkash-btn {
+    background-color: #e2136e !important;
+    width: 100%;
+    margin: 10px 0 0 0 !important;
+    border-radius: 5px !important;
+}
+
+.bkash-btn:hover {
+    background-color: #b80c56 !important;
+}
