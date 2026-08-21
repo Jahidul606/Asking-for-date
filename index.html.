@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Invitation</title>
+</head>
+<body>
+    <!-- Screen 1: The Question -->
+    <div id="screen1" class="card active">
+        <h1>Will you go on a date with me? 🌹</h1>
+        <div class="btn-group">
+            <button id="yesBtn" onclick="nextScreen(2)">Yes! 💕</button>
+            <button id="noBtn">No 😢</button>
+        </div>
+    </div>
+
+    <!-- Screen 2: Date & Time -->
+    <div id="screen2" class="card">
+        <h1>Pick a Date & Time 📅</h1>
+        <input type="date" id="dateInput">
+        <input type="time" id="timeInput">
+        <button onclick="nextScreen(3)">Next ➡️</button>
+    </div>
+
+    <!-- Screen 3: Food Selection -->
+    <div id="screen3" class="card">
+        <h1>What are we eating? 🍕</h1>
+        <div class="food-options">
+            <label><input type="checkbox" value="Pizza"> 🍕 Pizza</label>
+            <label><input type="checkbox" value="Burgers"> 🍔 Burgers</label>
+            <label><input type="checkbox" value="Sushi"> 🍣 Sushi</label>
+            <label><input type="checkbox" value="Dessert"> 🍰 Cake & Ice Cream</label>
+        </div>
+        <button onclick="nextScreen(4)">Next ➡️</button>
+    </div>
+
+    <!-- Screen 4: Funny Payment -->
+    <div id="screen4" class="card">
+        <h1>Checkout 💳</h1>
+        <p>Your total comes to: <strong>1000x Hugs & Kisses</strong></p>
+        <button onclick="nextScreen(5)">Pay Now 💖</button>
+    </div>
+
+    <!-- Screen 5: Success -->
+    <div id="screen5" class="card">
+        <h1>It's a Date! 🎉</h1>
+        <p>I can't wait to see you! Check your phone for details soon.</p>
+    </div>
+</body>
+</html>
